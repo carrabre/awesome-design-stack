@@ -575,9 +575,9 @@ We review unusual websites, GitHub repos and web apps in short videos. The write
 
 ## Sponsors
 
-This list is free and open source. Brands that want to appear here or collaborate with us can write to [colab@fluyeporlaweb.com](mailto:colab@fluyeporlaweb.com) or visit [fluyeporlaweb.com/patrocina](https://fluyeporlaweb.com/patrocina?src=github).
+This list is free and open source. Brands that want to appear here or collaborate with us can write to [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com) or visit [fluyeporlaweb.com/#colaboraciones](https://fluyeporlaweb.com/?src=github#colaboraciones).
 
-**[Your brand here](https://fluyeporlaweb.com/patrocina?src=github)**
+**[Your brand here](https://fluyeporlaweb.com/?src=github#colaboraciones)**
 
 ## More from fluyeporlaweb
 
@@ -600,6 +600,6 @@ To the extent possible under law, the contributors have waived all copyright and
 <p align="center">
   Maintained by <a href="https://fluyeporlaweb.com?src=github">fluyeporlaweb</a> &#183;
   <a href="https://x.com/fluyeporlaweb">@fluyeporlaweb</a> &#183;
-  <a href="mailto:colab@fluyeporlaweb.com">colab@</a> &#183;
+  <a href="mailto:fluyeporlaweb@gmail.com">fluyeporlaweb@gmail.com</a> &#183;
   <a href="README.es.md">Versión en español</a>
 </p>

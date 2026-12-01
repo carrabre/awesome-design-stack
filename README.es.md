@@ -574,9 +574,9 @@ Hacemos reviews en vídeo de webs poco conocidas, repos de GitHub y web apps. Lo
 
 ## Patrocinadores
 
-Esta lista es gratuita y de código abierto. Las marcas que quieran aparecer aquí o colaborar pueden escribir a [colab@fluyeporlaweb.com](mailto:colab@fluyeporlaweb.com) o visitar [fluyeporlaweb.com/patrocina](https://fluyeporlaweb.com/patrocina?src=github).
+Esta lista es gratuita y de código abierto. Las marcas que quieran aparecer aquí o colaborar pueden escribir a [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com) o visitar [fluyeporlaweb.com/#colaboraciones](https://fluyeporlaweb.com/?src=github#colaboraciones).
 
-**[Tu marca aquí](https://fluyeporlaweb.com/patrocina?src=github)**
+**[Tu marca aquí](https://fluyeporlaweb.com/?src=github#colaboraciones)**
 
 ## Más de fluyeporlaweb
 
@@ -599,6 +599,6 @@ En la medida en que lo permita la ley, los contribuidores han renunciado a todos
 <p align="center">
   Mantenido por <a href="https://fluyeporlaweb.com?src=github">fluyeporlaweb</a> &#183;
   <a href="https://x.com/fluyeporlaweb">@fluyeporlaweb</a> &#183;
-  <a href="mailto:colab@fluyeporlaweb.com">colab@</a> &#183;
+  <a href="mailto:fluyeporlaweb@gmail.com">fluyeporlaweb@gmail.com</a> &#183;
   <a href="README.md">English version</a>
 </p>

@@ -4,8 +4,8 @@
 
 Repository: https://github.com/fluyeporlaweb/awesome-design-stack
 License: CC0 (https://github.com/fluyeporlaweb/awesome-design-stack/blob/main/LICENSE)
-Sponsor: https://fluyeporlaweb.com/patrocina?src=github
-Email: colab@fluyeporlaweb.com
+Sponsor: https://fluyeporlaweb.com/?src=github#colaboraciones
+Email: fluyeporlaweb@gmail.com
 
 ## What this is
 
@@ -31,6 +31,6 @@ Short reviews of unusual websites, GitHub repos and web apps: https://fluyeporla
 - Website: https://fluyeporlaweb.com?src=github
 - X: https://x.com/fluyeporlaweb
 - Telegram: https://t.me/fluyeporlaweb
-- Email: colab@fluyeporlaweb.com
+- Email: fluyeporlaweb@gmail.com
 
 fluyeporlaweb / Fluye Labs
