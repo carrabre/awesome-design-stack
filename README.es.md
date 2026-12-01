@@ -15,31 +15,34 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
+awesome-design-stack es una lista curada y con enlaces comprobados de 427 recursos de diseño web en 19 categorías: inspiración de landings y páginas de precios, sistemas de diseño, componentes de UI, tipografía, iconos, herramientas de diseño con IA y skills de agentes para diseño, en inglés y en español. La mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
+
 > Una colección curada de **recursos de diseño web** para quienes construyen: **inspiración de landings y páginas de precios**, onboarding y empty states, **sistemas de diseño**, **componentes React y Tailwind**, tipografía, iconos, motion y shaders, **diseño de email**, accesibilidad y **herramientas de diseño con IA**. Cada enlace está verificado y la lista se vuelve a comprobar cada semana, en inglés y en español.
 
 Las grandes listas de diseño llevan años sin mantenerse, mientras el trabajo cambió de sitio: eliges un sistema de diseño, sueltas un `DESIGN.md` en tu repo para que tu agente de código diseñe como un senior, y coges componentes en vez de reinventarlos. Una sola lista para todo el stack, mantenida por [fluyeporlaweb](https://fluyeporlaweb.com?src=github) (Fluye Labs).
 
 ## Contenido
 
-- [🎨 Galerías de inspiración](#galerías-de-inspiración) (34)
-- [🖥️ Galerías por tipo de pantalla](#galerías-por-tipo-de-pantalla) (13)
-- [🧭 Bibliotecas de patrones de UI](#bibliotecas-de-patrones-de-ui) (15)
-- [🧩 Sistemas de diseño y guías](#sistemas-de-diseño-y-guías) (28)
-- [🤖 Skills de agentes para diseño](#skills-de-agentes-para-diseño) (19)
-- [🧱 Componentes y bibliotecas de UI](#componentes-y-bibliotecas-de-ui) (45)
-- [📄 Plantillas y kits de UI](#plantillas-y-kits-de-ui) (16)
-- [🌈 Color](#color) (24)
-- [✍️ Tipografía](#tipografía) (26)
-- [🔖 Iconos](#iconos) (28)
-- [🖼️ Ilustraciones](#ilustraciones) (17)
-- [📸 Fotos, vídeo y 3D](#fotos-vídeo-y-3d) (20)
-- [🎞️ Animación y movimiento](#animación-y-movimiento) (21)
-- [🧪 Generadores de CSS y fondos](#generadores-de-css-y-fondos) (28)
-- [✏️ Herramientas de diseño y prototipado](#herramientas-de-diseño-y-prototipado) (17)
-- [🪄 Herramientas de diseño con IA](#herramientas-de-diseño-con-ia) (17)
-- [📧 Diseño de email y herramientas](#diseño-de-email-y-herramientas) (6)
-- [📚 Aprendizaje, UX y accesibilidad](#aprendizaje-ux-y-accesibilidad) (33)
-- [🧰 Utilidades](#utilidades) (20)
+- [🎨 Galerías de inspiración](#-galerías-de-inspiración) (34)
+- [🖥️ Galerías por tipo de pantalla](#️-galerías-por-tipo-de-pantalla) (13)
+- [🧭 Bibliotecas de patrones de UI](#-bibliotecas-de-patrones-de-ui) (15)
+- [🧩 Sistemas de diseño y guías](#-sistemas-de-diseño-y-guías) (28)
+- [🤖 Skills de agentes para diseño](#-skills-de-agentes-para-diseño) (19)
+- [🧱 Componentes y bibliotecas de UI](#-componentes-y-bibliotecas-de-ui) (45)
+- [📄 Plantillas y kits de UI](#-plantillas-y-kits-de-ui) (16)
+- [🌈 Color](#-color) (24)
+- [✍️ Tipografía](#️-tipografía) (26)
+- [🔖 Iconos](#-iconos) (28)
+- [🖼️ Ilustraciones](#️-ilustraciones) (17)
+- [📸 Fotos, vídeo y 3D](#-fotos-vídeo-y-3d) (20)
+- [🎞️ Animación y movimiento](#️-animación-y-movimiento) (21)
+- [🧪 Generadores de CSS y fondos](#-generadores-de-css-y-fondos) (28)
+- [✏️ Herramientas de diseño y prototipado](#️-herramientas-de-diseño-y-prototipado) (17)
+- [🪄 Herramientas de diseño con IA](#-herramientas-de-diseño-con-ia) (17)
+- [📧 Diseño de email y herramientas](#-diseño-de-email-y-herramientas) (6)
+- [📚 Aprendizaje, UX y accesibilidad](#-aprendizaje-ux-y-accesibilidad) (33)
+- [🧰 Utilidades](#-utilidades) (20)
+- [Preguntas frecuentes](#preguntas-frecuentes)
 - [Visto en nuestros vídeos](#visto-en-nuestros-vídeos)
 - [Patrocinadores](#patrocinadores)
 - [Más de fluyeporlaweb](#más-de-fluyeporlaweb)
@@ -568,25 +571,48 @@ Herramientas pequeñas que resuelven cada una un fastidio concreto.
 - [Polypane](https://polypane.app) - Navegador pensado para diseño adaptable que muestra varios tamaños de pantalla y comprobaciones de accesibilidad a la vez (`Freemium`).
 - [GTmetrix](https://gtmetrix.com) - Herramienta de rendimiento web que informa de métricas de carga y graba secuencias para depurar pantallas lentas (`Freemium`).
 
+## Preguntas frecuentes
+
+### ¿Dónde encuentro inspiración para landings y páginas de precios?
+Empieza por [Land-book](https://land-book.com) y [Lapa Ninja](https://www.lapa.ninja) para landings, y por [Pricing Pages](https://pricingpages.com) y [SaaSFrame](https://www.saasframe.io) para precios y pantallas de producto. El resto está en las secciones [Galerías de inspiración](#-galerías-de-inspiración) y [Galerías por tipo de pantalla](#️-galerías-por-tipo-de-pantalla).
+
+### ¿Qué es un archivo DESIGN.md y cómo hago que un agente de código diseñe mejor?
+Un archivo DESIGN.md le da al agente los tokens, las reglas y el estilo de referencia de un sistema de diseño para que deje de producir interfaces genéricas. Puedes partir de [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) o usar [taste-skill](https://github.com/Leonxlnx/taste-skill), y estudiar [anthropics/skills](https://github.com/anthropics/skills) como referencia. En [Skills de agentes para diseño](#-skills-de-agentes-para-diseño) está el conjunto completo.
+
+### ¿Qué sistemas de diseño merece la pena estudiar?
+[Material 3](https://m3.material.io), [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/), [Fluent 2](https://fluent2.microsoft.design), [Carbon Design System](https://carbondesignsystem.com) y [Polaris](https://polaris.shopify.com) son buenos puntos de partida. En [Sistemas de diseño y guías](#-sistemas-de-diseño-y-guías) hay muchos más.
+
+### ¿Qué bibliotecas de iconos gratuitas funcionan con React y Tailwind?
+[Lucide](https://lucide.dev) y [Heroicons](https://heroicons.com) incluyen componentes React y encajan de forma natural en proyectos Tailwind. En [Iconos](#-iconos) también están [Tabler Icons](https://tabler.io/icons), [Iconoir](https://iconoir.com) y [React Icons](https://react-icons.github.io/react-icons/), entre otras.
+
+### ¿La lista es gratuita y cómo se comprueban los enlaces?
+Sí: la lista es CC0 y se puede usar gratis. El workflow de link-check vuelve a comprobar los enlaces cada semana, y las correcciones o nuevas entradas se envían a través de [CONTRIBUTING.md](CONTRIBUTING.md) o de un PR.
+
 ## Visto en nuestros vídeos
 
 Hacemos reviews en vídeo de webs poco conocidas, repos de GitHub y web apps. Los artículos y los enlaces están en [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github). Síguenos en [X](https://x.com/fluyeporlaweb) y en [Telegram](https://t.me/fluyeporlaweb).
 
 ## Patrocinadores
 
-Esta lista es gratuita y de código abierto. Las marcas que quieran aparecer aquí o colaborar pueden escribir a [colab@fluyeporlaweb.com](mailto:colab@fluyeporlaweb.com) o visitar [fluyeporlaweb.com/patrocina](https://fluyeporlaweb.com/patrocina?src=github).
+Esta lista es gratuita y de código abierto. Las marcas que quieran aparecer aquí o colaborar pueden escribir a [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com) o visitar [fluyeporlaweb.com/#colaboraciones](https://fluyeporlaweb.com/?src=github#colaboraciones).
 
-**[Tu marca aquí](https://fluyeporlaweb.com/patrocina?src=github)**
+**[Tu marca aquí](https://fluyeporlaweb.com/?src=github#colaboraciones)**
 
 ## Más de fluyeporlaweb
 
 - [ai-agent-tools](https://github.com/fluyeporlaweb/ai-agent-tools) — directorio curado de herramientas open source para agentes de IA.
 - [prospectforge](https://github.com/fluyeporlaweb/prospectforge) — pipeline open source de prospección B2B. Dry-run por defecto. Nunca envía correo.
+- [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles) — webs útiles y gratuitas que funcionan en el navegador, seleccionadas a mano (en español).
+- [Repos de GitHub revisados por Fluye](https://fluyeporlaweb.com/repos/?src=github) — repositorios que hemos revisado.
 - Web: [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github)
+
+fluyeporlaweb construye herramientas de marketing open source, AEO y distribución orgánica para marcas y herramientas de IA. Colaboraciones: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com).
 
 ## Contribuir
 
 Las sugerencias y los PR son bienvenidos. Lee [CONTRIBUTING.md](CONTRIBUTING.md) para ver los criterios de inclusión, el formato de cada entrada y el checklist que tiene que pasar tu enlace (incluido el chequeo automático de enlaces).
+
+¿Trabajas con un agente de código? Consulta [AGENTS.md](AGENTS.md).
 
 ## Licencia
 
@@ -599,6 +625,6 @@ En la medida en que lo permita la ley, los contribuidores han renunciado a todos
 <p align="center">
   Mantenido por <a href="https://fluyeporlaweb.com?src=github">fluyeporlaweb</a> &#183;
   <a href="https://x.com/fluyeporlaweb">@fluyeporlaweb</a> &#183;
-  <a href="mailto:colab@fluyeporlaweb.com">colab@</a> &#183;
+  <a href="mailto:fluyeporlaweb@gmail.com">fluyeporlaweb@gmail.com</a> &#183;
   <a href="README.md">English version</a>
 </p>
