@@ -35,7 +35,7 @@ The big design lists went stale years ago, while the work moved on: you pick a d
 - [✍️ Typography](#️-typography) (26)
 - [🔖 Icons](#-icons) (28)
 - [🖼️ Illustrations](#️-illustrations) (17)
-- [📸 Stock photos, video and 3D](#-stock-photos-video-and-3d) (20)
+- [📸 Stock photos, video and 3D](#-stock-photos-video-and-3d) (21)
 - [🎞️ Animation and motion](#️-animation-and-motion) (21)
 - [🧪 CSS generators and backgrounds](#-css-generators-and-backgrounds) (28)
 - [✏️ Prototyping and design tools](#️-prototyping-and-design-tools) (17)
